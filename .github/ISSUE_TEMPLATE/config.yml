@@ -4,5 +4,5 @@ contact_links:
     url: https://www.patreon.com/c/EyeoftheEnfolder
     about: Send me a message on Patreon. No paid membership needed.
   - name: Data protection requests
-    url: mailto:privacy@eyeoftheenfolder.com
-    about: Access to or deletion of your personal data. Please don't open a public issue for this.
+    url: https://eyeoftheenfolder.com/privacy.html
+    about: Access to or deletion of your personal data. E-mail privacy@eyeoftheenfolder.com (see the privacy notice). Please don't open a public issue for this.
