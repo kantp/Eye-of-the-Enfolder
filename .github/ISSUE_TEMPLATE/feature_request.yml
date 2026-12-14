@@ -1,0 +1,22 @@
+name: Feature idea
+description: Something you'd like Eye of the Enfolder to do.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Please don't include personal data: no names, e-mail addresses, account details, or exports of your collection.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      placeholder: Let me sort a binder by color …
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve for you?
+      placeholder: When I sort a new set into binders, I …
+    validations:
+      required: true

@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Eye of the Enfolder doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Please don't include personal data: no names, e-mail addresses, account details, or exports of your collection. For anything about your personal data (access, deletion), e-mail privacy@eyeoftheenfolder.com instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: When I commit a binder page, two cards end up with the wrong set …
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Scan → Binder
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 143, Safari 19, Firefox 146 …
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and operating system
+      placeholder: MacBook Air M2, macOS 26 / iPhone 15, iOS 26 / Windows 11 desktop …
+    validations:
+      required: true
+  - type: input
+    id: camera
+    attributes:
+      label: Camera (for scanning problems)
+      placeholder: Logitech C920 on a stand / the phone's back camera …
+  - type: textarea
+    id: console
+    attributes:
+      label: Errors in the browser console (optional)
+      description: In Chrome, View → Developer → JavaScript Console. Copy any red lines.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or a short video (optional)
+      description: Drag files in here. Check they don't show personal data.
